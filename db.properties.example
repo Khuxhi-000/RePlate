@@ -1,0 +1,6 @@
+# MySQL Database Configuration Template for RePlate
+# Copy this file to db.properties and set your local MySQL password.
+db.url=jdbc:mysql://localhost:3306/replate_db?createDatabaseIfNotExist=true&allowPublicKeyRetrieval=true&serverTimezone=Asia/Kolkata
+db.user=root
+db.password=YOUR_MYSQL_PASSWORD_HERE
+
